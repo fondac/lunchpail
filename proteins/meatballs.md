@@ -1,7 +1,7 @@
 # Meatballs
 
 ## Ingredients
-- 1 lb ground ground turkey 
+- 1 lb ground ground turkey // Nov 30 sub in ground beef
 - 1/2 c Panko breadcrumbs
 - 1 egg
 - 1 teaspoon garlic powder

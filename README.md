@@ -1,5 +1,5 @@
 ## Recipes for Monday
-- **_CHANGE_**: smaller falafel balls
+- **_CHANGE_**: smaller falafel balls // ground beef instead of turkey for meatballs
 - [Falafel](https://fondac.github.io/lunchpail/entrees/______.html)
 - [Meatball pasta](https://fondac.github.io/lunchpail/entrees/_______.html)
 - [Beluga salad](https://fondac.github.io/lunchpail/entrees/_______.html)

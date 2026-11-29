@@ -1,9 +1,10 @@
 ## Recipes for Monday
 - **_CHANGE_**: smaller falafel balls // ground beef instead of turkey for meatballs
-- [Falafel](https://fondac.github.io/lunchpail/entrees/______.html)
-- [Meatball pasta](https://fondac.github.io/lunchpail/entrees/_______.html)
-- [Beluga salad](https://fondac.github.io/lunchpail/entrees/_______.html)
-- [Split pea soup](https://fondac.github.io/lunchpail/entrees/______.html)
+- [Falafel](https://fondac.github.io/lunchpail/entrees/______.html) ______
+- [Meatball pasta](https://fondac.github.io/lunchpail/entrees/_______.html) ______
+- [Beluga salad](https://fondac.github.io/lunchpail/entrees/_______.html) _______
+- [Split pea soup](https://fondac.github.io/lunchpail/entrees/______.html) ______
+- ????
 - As time permits:
     - 1 large carrot: Cut off ends and peel. Cut into 4 pieces length-wise, then into matchsticks about a pinky finger long.
 

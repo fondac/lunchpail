@@ -1,6 +1,6 @@
 ## Recipes for Monday
 - Falafel pockets
-    - Bake [falafel balls](https://fondac.github.io/lunchpail/entrees/falafel.html)
+    - Bake [falafel balls](https://fondac.github.io/lunchpail/entrees/falafel.html) **(trying new size)**
     - Prepare salad for falafel (store separately from falafel). Combine coarsely chopped container of super greens, 1 tomato diced, 1/2 cucumber diced, and light drizzle of extra-virgin olive oil and red wine vinegar. 
 - Pasta with meatballs and chard
     - [Meatballs](https://fondac.github.io/lunchpail/proteins/meatballs.html)

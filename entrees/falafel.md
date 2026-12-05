@@ -18,7 +18,7 @@ Based on [Love and Lemons](https://www.loveandlemons.com/falafel/#wprm-recipe-co
 For serving
 - Pita bread
 - Hummus
-- Diced veggies, tomato, cucumber
+- Diced veggies, tomato, cucumber // Salad to be separately from falafel balls: Combine coarsely chopped container of super greens, 1 tomato diced, 1/2 cucumber diced, and light drizzle of extra-virgin olive oil and red wine vinegar. 
 - Fresh herbs, chopped parsley, fresh mint
 - Pickled Red Onions
 - Tahini Sauce

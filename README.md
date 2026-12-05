@@ -6,7 +6,7 @@
 - Chicken stew
     - [Maafe](https://fondac.github.io/lunchpail/entrees/maafe.html)
     - [Parsnips](https://fondac.github.io/lunchpail/vegetables/roasted-vegetables.html#parsnips)
-- [Pork chile verde](https://fondac.github.io/lunchpail/vegetables/roasted-vegetables.html#parsnips)
+- [Pork chile verde](https://fondac.github.io/lunchpail/entrees/pork-chile-verde.html)
     - Sides to be stored separately:
         - Oven to 400 F.
         - Wrap beets in foil and bake until tender, about 2–2.5 hours.

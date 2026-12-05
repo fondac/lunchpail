@@ -12,8 +12,8 @@ Adapted from [Daring Grourmet](https://www.daringgourmet.com/misir-wat-ethiopian
 
 ## Instructions
 1. Melt 3 tablespoons of the clarified butter in a Dutch oven.
-2. Add the onions and cook over medium-high heat for 8-10 minutes until golden brown.  
-3. Add the garlic, tomatoes, and tomato paste. Cook for 5-7 minutes. Reduce the heat if needed to prevent burning.
-4. Add the lentils, broth and salt, bring it to a boil, reduce the heat to low and cover and simmer the lentils, stirring occasionally, for 40 minutes (adding more broth if needed) or until the lentils are soft.
+2. Add the onions and cook over medium heat for 8-10 minutes until golden.  
+3. Add the garlic, tomatoes, and tomato paste. Reduce heat to low-medium. Cook for 5-7 minutes. 
+4. Add the lentils, broth and salt. Bring mixture to a boil, reduce the heat to low, cover, and simmer the lentils, stirring occasionally, for 40 minutes (adding more broth if needed) or until the lentils are soft.
 5. When serving: separate out non-spicy portions. Stir in remaining tablespoon of clarified butter and 1/2 teaspoon berbere to spicy portions. 
 

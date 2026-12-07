@@ -2,7 +2,7 @@
 - [Kaddu](https://fondac.github.io/lunchpail/entrees/kaddu.html)
 - Lentils and veg
     - [Lentils](https://fondac.github.io/lunchpail/proteins/ethiopian-lentils.html) (please be conservative with heat and stir often since new Dutch oven seems finicky with burning)
-    - Seasonal veg________, stored separately.
+    - [Cauliflower](https://fondac.github.io/lunchpail/vegetables/roasted-vegetables.html#cauliflower), stored separately.
 - Chicken stew
     - [Maafe](https://fondac.github.io/lunchpail/entrees/maafe.html)
     - [Parsnips](https://fondac.github.io/lunchpail/vegetables/roasted-vegetables.html#parsnips)

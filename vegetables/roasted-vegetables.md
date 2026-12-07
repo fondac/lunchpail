@@ -9,8 +9,9 @@
 2. Roast at 375 F on metal sheet pan (no parchment) until soft. 
 
 ## Cauliflower
-1. Toss with garlic powder, paprika, and black pepper.
-2. Bake cauliflower at 375 F for 30–45 minutes or until very soft (not al dente)
+1. If whole, cut into bite-size florets. 
+2. Toss with garlic powder, paprika, and black pepper.
+3. Bake cauliflower at 375 F for 30–45 minutes or until very soft (not al dente)
 
 ## Cauliflower and radishes
 1. Scrub radishes and cut off ends.

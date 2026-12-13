@@ -1,23 +1,16 @@
 ## Recipes for Monday
-- [Kaddu](https://fondac.github.io/lunchpail/entrees/kaddu.html)
-- Lentils and veg
-    - [Lentils](https://fondac.github.io/lunchpail/proteins/ethiopian-lentils.html) (please be conservative with heat and stir often since new Dutch oven seems finicky with burning)
-    - [Cauliflower](https://fondac.github.io/lunchpail/vegetables/roasted-vegetables.html#cauliflower), stored separately.
-- Chicken stew
-    - [Maafe](https://fondac.github.io/lunchpail/entrees/maafe.html)
-    - [Parsnips](https://fondac.github.io/lunchpail/vegetables/roasted-vegetables.html#parsnips)
-- [Pork chile verde](https://fondac.github.io/lunchpail/entrees/pork-chile-verde.html)
-- Extras:
-    - [Portuguese baked eggs](https://fondac.github.io/lunchpail/breakfast/portuguese-baked-eggs.html)
-    - 1 large carrot: Cut off ends and peel. Cut into 4 pieces length-wise, then into matchsticks about a pinky finger long.
+- [White bean and broccoli rabe stew](https://fondac.github.io/lunchpail/entrees/bean-stew-broccoli-rabe.html)
+- [Eggplant bolognese](https://fondac.github.io/lunchpail/entrees/eggplant-bolognese.html)
+- [Mexican barley casserole](https://fondac.github.io/lunchpail/entrees/mexican-barley-casserole.html) 
+- [Frittata](https://fondac.github.io/lunchpail/breakfast/frittata.html)
 
-## Menu for week of Dec 6 
+## Menu for week of Dec 13 
 - **Sun**: Fish, starch, veg // shop, cook all, refrigerate meat/seafood, identify dishes to bake in Pyrex storage, prep kitchen, defrost relevant items
-- **Mon**: Kaddu, rice // cook rice 
-- **Tues**: Red lentils, seasonal veg, rice // cook rice if needed 
-- **Wed**: Maafe, parsnips, rice // cook rice if needed
-- **Thurs**: Pork chile verde, rice // cook rice if needed
-- **Fri**: Leftovers or takeout // cook if needed 
+- **Mon**: White bean and broccoli rabe stew, bread // cook rice 
+- **Tues**: Eggplant bolognese // :) 
+- **Wed**: Mexican barley casserole // :) 
+- **Thurs**: Frozen leftovers // :) 
+- **Fri**: Leftovers or takeout // :) 
 - **Sat**: Mom meal // shopping list
 
 ## All recipes and notes

@@ -12,7 +12,7 @@ Based on [NYT](https://web.archive.org/web/20251113091034/https://cooking.nytime
 - 3 garlic cloves, minced
 - 2 tablespoons tomato paste
 - 3 cups broth
-- 1 cup canned whole tomatoes, crushed with your hands 
+- 1 cup canned whole tomatoes, crushed with your hands // this doesn't seem like enough tomato. have extra set aside in case it's needed
 - 1 teaspoon dried oregano
 - 1 basil sprig, chopped, plus more for garnishing
 - 2 tablespoons unsalted butter
